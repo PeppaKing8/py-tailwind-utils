@@ -788,6 +788,48 @@ class _FontStretch:
 
 FontStretch = _FontStretch()
 
+class _FontVariantNumeric:
+    _sv_class = sv.FontVariantNumeric
+
+    @property
+    def normal_nums(cls):
+        return noop / sv.FontVariantNumeric.normal_nums
+
+    @property
+    def ordinal(cls):
+        return noop / sv.FontVariantNumeric.ordinal
+
+    @property
+    def slashed_zero(cls):
+        return noop / sv.FontVariantNumeric.slashed_zero
+
+    @property
+    def lining_nums(cls):
+        return noop / sv.FontVariantNumeric.lining_nums
+
+    @property
+    def oldstyle_nums(cls):
+        return noop / sv.FontVariantNumeric.oldstyle_nums
+
+    @property
+    def proportional_nums(cls):
+        return noop / sv.FontVariantNumeric.proportional_nums
+
+    @property
+    def tabular_nums(cls):
+        return noop / sv.FontVariantNumeric.tabular_nums
+
+    @property
+    def diagonal_fractions(cls):
+        return noop / sv.FontVariantNumeric.diagonal_fractions
+
+    @property
+    def stacked_fractions(cls):
+        return noop / sv.FontVariantNumeric.stacked_fractions
+
+
+FontVariantNumeric = _FontVariantNumeric()
+
 
 class _FontWeight:
     _sv_class = sv.FontWeight
@@ -1510,6 +1552,64 @@ class _Whitespace:
         return noop / sv.Whitespace.break_spaces
     
 Whitespace = _Whitespace()
+
+class _WordBreak:
+    _sv_class = sv.WordBreak
+
+    @property
+    def normal(cls):
+        return noop / sv.WordBreak.normal
+
+    @property
+    def words(cls):
+        return noop / sv.WordBreak.words
+
+    @property
+    def all(cls):
+        return noop / sv.WordBreak.all
+
+    @property
+    def keep(cls):
+        return noop / sv.WordBreak.keep
+
+
+WordBreak = _WordBreak()
+
+class _OverflowWrap:
+    _sv_class = sv.OverflowWrap
+
+    @property
+    def break_word(cls):
+        return noop / sv.OverflowWrap.break_word
+
+    @property
+    def anywhere(cls):
+        return noop / sv.OverflowWrap.anywhere
+
+    @property
+    def normal(cls):
+        return noop / sv.OverflowWrap.normal
+
+
+OverflowWrap = _OverflowWrap()
+
+class _Hyphens:
+    _sv_class = sv.Hyphens
+
+    @property
+    def none(cls):
+        return noop / sv.Hyphens.none
+
+    @property
+    def manual(cls):
+        return noop / sv.Hyphens.manual
+
+    @property
+    def auto(cls):
+        return noop / sv.Hyphens.auto
+
+
+Hyphens = _Hyphens()
 
 
 class _Overflow:

@@ -291,7 +291,17 @@ class FontStretch(Enum):
     extra_expanded = "font-stretch-extra-expanded"
     ultra_expanded = "font-stretch-ultra-expanded"
     
-
+class FontVariantNumeric(Enum):
+    normal_nums = "normal-nums"
+    ordinal = "ordinal"
+    slashed_zero = "slashed-zero"
+    lining_nums = "lining-nums"
+    oldstyle_nums = "oldstyle-nums"
+    proportional_nums = "proportional-nums"
+    tabular_nums = "tabular-nums"
+    diagonal_fractions = "diagonal-fractions"
+    stacked_fractions = "stacked-fractions"
+    
 class FontWeight(Enum):
     thin = "font-thin"
     extralight = "font-extralight"
@@ -578,6 +588,22 @@ class WordBreak(Enum):
     all = "break-all"
     keep = "break-keep"
 
+
+class OverflowWrap(Enum):
+    break_word = "wrap-break-word"
+    anywhere = "wrap-anywhere"
+    normal = "wrap-normal"
+
+
+class Hyphens(Enum):
+    none = "hyphens-none"
+    manual = "hyphens-manual"
+    auto = "hyphens-auto"
+
+
+
+
+    
 #. TODO: has been replaced with grid-auto-rows and grid-auto-cols     
 # class GridAuto(Enum):
 #     cauto = "grid-cols-auto"
@@ -588,6 +614,7 @@ class WordBreak(Enum):
 #     rmin = "grid-ros-min"
 #     rmax = "grid-rows-max"
 #     rfr = "grid-rows-fr"
+
 
 class Transition(Enum):
     none = "transition-none"

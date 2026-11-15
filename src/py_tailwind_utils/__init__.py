@@ -72,6 +72,7 @@ from .style_values_noop import FontSmoothing as fm
 from .style_values_noop import FontStyle as fy
 from .style_values_noop import FontWeight as fw
 from .style_values_noop import FontStretch as fs
+from .style_values_noop import FontVariantNumeric as fvn
 #from .style_values_noop import GridAuto as ga
 from .style_values_noop import GridFlow as gf
 from .style_values_noop import JustifyContent as jc
@@ -95,7 +96,7 @@ from .style_values_noop import Table as tbl
 from .style_values_noop import TextAlign as ta
 from .style_values_noop import TextTransform as tt
 from .style_values_noop import TextWrap as tw 
-from .style_values_noop import TextOverflow as to # clash with gradient to
+from .style_values_noop import TextOverflow as textoverflow # clash with gradient to
 from .style_values_noop import VerticalAlign as verticalalign
 from .style_values_noop import TextDecoration as textdecoration
 from .style_values_noop import DecorationStyle as decorationstyle
