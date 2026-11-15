@@ -34,7 +34,7 @@ def build_gradient_expr(from_color_idvexpr,
              to_color_idivexpr,
              via_color_idivexpr=None,
              *args,
-             direction="bl"
+             direction="r"
              ):
     """
     for now only considering bg gradient;
@@ -46,7 +46,7 @@ def build_gradient_expr(from_color_idvexpr,
         vias = [gvia_/_ for _ in args]
         
     return [
-        bg / "gradient-to-t",
+        bg / f"linear-to-{direction}",
         gfrom_ / from_color_idvexpr,
         gto_ / to_color_idivexpr,
         gvia_ / via_color_idivexpr,
